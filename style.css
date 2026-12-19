@@ -1,0 +1,96 @@
+* { box-sizing: border-box }
+:root { --accent: #e52336; --ink: #10131a; scroll-behavior: smooth; scroll-padding-top: 68px }
+body { margin: 0; color: var(--ink); font: 16px/1.6 Arial, "PingFang SC", "Microsoft YaHei", sans-serif }
+a,button { text-decoration: none; color: inherit; transition: color .2s, background-color .2s }
+button { border: 0; padding: 0; background: none; cursor: pointer; font: inherit }
+a:focus-visible,button:focus-visible { outline: 3px solid #30afff; outline-offset: 4px }
+.wrap { width: min(86%,1320px); margin: auto }
+header { position: sticky; top: 0; background: white; z-index: 2 }
+nav,footer .wrap,.actions,.actions button,.brand,.bar { display: flex; align-items: center }
+nav { height: 68px; gap: 38px; font-size: 15px; font-weight: 600 }
+.brand { margin-right: auto; font: italic 1000 32px/1 Arial,sans-serif; letter-spacing: -2px }
+.brand i { width: 25px; height: 23px; margin-right: 9px; transform: skew(-24deg); background: linear-gradient(90deg,var(--accent) 32%,transparent 32% 44%,var(--accent) 44%) }
+.nav-download { padding: 7px 22px; background: var(--ink); color: white }
+nav a:not(.nav-download):hover,footer a:hover,#download a:hover { color: var(--accent) }
+.nav-download:hover { background: var(--accent) }
+.hero { position: relative; background:#060913; color:white; overflow:hidden }
+.hero video,.hero::after { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:59% center }
+.hero::after { content:""; background:linear-gradient(90deg,#040716ed,rgba(3,9,24,.63) 32%,transparent 65%),linear-gradient(0deg,#02061a66,transparent 30%,transparent 85%,#02040bba) }
+.hero .wrap { position:relative; z-index:1; min-height:clamp(530px,46vw,850px); display:flex; align-items:center }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(32px,3.2vw,58px); line-height:1.2; letter-spacing:.065em }
+h1 em { display:block; margin:0 0 16px -4px; font:italic 1000 clamp(66px,7.2vw,126px)/1 Arial,sans-serif; letter-spacing:-.055em }
+h1 span { color:#ff3949 }
+.intro p { margin:24px 0 44px; color:#e6eaf3; letter-spacing:.05em }
+.actions { gap:32px; font-weight:bold }
+.actions button { gap:10px }
+.cta { display:flex; align-items:center; justify-content:space-between; padding:0 24px; min-width:164px; height:52px; background:var(--accent) }
+.cta:hover { background:#fa3346 }
+.cta span,.packages span { font:24px Arial }
+.play { border-radius:50%; width:34px; height:34px; border:1.5px solid; display:grid; place-items:center }
+.play::before { content:''; margin-left:3px; border:6px solid transparent; border-right:0; border-left:9px solid currentColor }
+button:hover .play { background:var(--accent); border-color:var(--accent) }
+small { font-weight:400; font-size:13px; font-variant-numeric:tabular-nums }
+#motion { position:absolute; right:0; bottom:28px; width:38px; height:38px; border:1px solid #ffffff85; border-radius:50%; background:#0003; font-size:14px }
+#film { padding:clamp(54px,6vw,110px) 0 }
+h2 { font-size:clamp(30px,3vw,52px); line-height:1.2; letter-spacing:.015em }
+.gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:38px }
+.gallery button { text-align:left; align-self:start }
+.still { position:relative; color:white; display:block; overflow:hidden; background:#111521 }
+img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; transition:transform .5s }
+.gallery button:hover img { transform:scale(1.055) }
+.still .play { position:absolute; bottom:16px; left:18px; background:#0005 }
+.still small { position:absolute; bottom:16px; right:16px; background:#000a; padding:1px 8px }
+.gallery strong { display:block; font-size:24px; margin:18px 0 5px }
+.gallery strong + span { font-size:15px; color:#565f70 }
+#download { color:white; background:#10131a; padding:80px 0 }
+#download .wrap { display:grid; grid-template-columns:1fr 1.2fr; gap:42px }
+#download p { margin:18px 0; color:#b3bac6; font-size:15px }
+#download p+a { font-size:14px; border-bottom:1px solid #888; padding-bottom:4px }
+.packages a { display:grid; grid-template-columns:1fr auto 30px; align-items:center; gap:24px; padding:22px 0; border-top:1px solid #474b54; font-size:22px }
+.packages a:last-child { border-bottom:1px solid #474b54 }
+.packages small { color:#c1c6d1 }
+footer { color:#aeb4bf; background:#090b10; font-size:13px }
+footer .wrap { min-height:74px; gap:22px }
+footer span { margin-right:auto }
+dialog { border:0; background:#10131a; color:white; padding:0; width:min(94vw,150vh,1500px); max-width:none }
+dialog::backdrop { background:#02040bed }
+dialog video { display:block; width:100%; aspect-ratio:16/9; max-height:80dvh; background:black }
+.bar { justify-content:space-between; padding:0 18px; height:48px }
+.bar button { font-size:28px; width:40px }
+body:has(dialog[open]) { overflow:hidden }
+@media(max-width:900px) {
+  #download .wrap { grid-template-columns:1fr }
+  .gallery { gap:16px }
+  .actions { gap:18px }
+  .hero video { object-position:52% center }
+}
+@media(max-width:720px) {
+  .wrap { width:89% }
+  nav { gap:18px; font-size:13px; height:58px }
+  .guide { display:none }
+  .brand { font-size:26px }
+  .brand i { width:19px; height:19px }
+  .nav-download { padding:7px 13px }
+  .hero .wrap { min-height:clamp(540px,76svh,710px); align-items:flex-end; padding-bottom:55px }
+  .hero video { object-position:70% 15%; height:65% }
+  .hero::after { background:linear-gradient(0deg,#060913 35%,transparent 68%,#03061155) }
+  h1 em { font-size:15.4vw; margin-bottom:12px }
+  h1 { font-size:8vw }
+  .intro p { font-size:13px; margin:16px 0 28px; letter-spacing:0 }
+  .cta { min-width:120px; padding:0 14px; height:45px }
+  .actions { font-size:14px; gap:20px }
+  .actions button { gap:6px }
+  .actions small { font-size:11px }
+  #motion { top:16px; right:0 }
+  .gallery { grid-template-columns:1fr; gap:32px; margin-top:26px }
+  .gallery strong { margin:12px 0 2px; font-size:21px }
+  #download { padding:52px 0 }
+  .packages a { grid-template-columns:1fr 30px; gap:4px; font-size:19px }
+  .packages span { grid-area:1/2/3/3 }
+  footer .wrap { font-size:11px; gap:12px; flex-wrap:wrap }
+}
+@media(prefers-reduced-motion:reduce) {
+  :root { scroll-behavior:auto }
+  * { transition:none }
+}

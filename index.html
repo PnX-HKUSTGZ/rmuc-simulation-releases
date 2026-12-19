@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="PnX 团队开发的 RMUC 2027 机甲对抗模拟器。观看双视角实机宣传片，下载 Windows 或 Linux 版，开始单机训练与局域网比赛。">
+  <meta property="og:image" content="https://pnx-hkustgz.github.io/rmuc-simulation-releases/media/hero.jpg">
+  <title>RMUC 2027 机甲对抗模拟器 | PnX</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="主导航">
+    <a class="brand" href="#home"><i></i>PnX</a>
+    <a href="#film">实机演示</a>
+    <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases#下载与运行" class="guide">安装指南</a>
+    <a class="nav-download" href="#download">下载模拟器</a>
+  </nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <video id="backdrop" muted playsinline loop poster="media/hero.jpg" aria-hidden="true"></video>
+    <div class="wrap">
+      <div class="intro">
+        <h1><em>RMUC <span>2027</span></em>机甲对抗模拟器</h1>
+        <p>单机训练　/　局域网对战　/　双视角回放</p>
+        <div class="actions">
+          <a class="cta" href="#download">立即下载 <span>↓</span></a>
+          <button data-film="trailer" data-title="RMUC 2027 实机宣传片"><i class="play"></i>观看宣传片 <small>01:00</small></button>
+        </div>
+      </div>
+      <button id="motion" aria-label="暂停背景视频" hidden>Ⅱ</button>
+    </div>
+  </section>
+  <section id="film" class="wrap">
+    <h2>赛场瞬间</h2>
+    <div class="gallery">
+      <button data-film="stairs" data-title="轮腿登阶">
+        <span class="still"><img src="media/stairs.jpg" alt="蓝方步兵登上三级台阶"><i class="play"></i><small>00:12</small></span>
+        <strong>轮腿登阶</strong>
+        <span>跟随蓝方 3 号，逐级跃上高台。</span>
+      </button>
+      <button data-film="exchange" data-title="三级兑矿">
+        <span class="still"><img src="media/exchange.jpg" alt="机械臂夹持能量单元对准兑换头"><i class="play"></i><small>00:16</small></span>
+        <strong>三级兑矿</strong>
+        <span>提拉、翻转、对正，近看机械臂完成装配。</span>
+      </button>
+      <button data-film="strike" data-title="远程打击">
+        <span class="still"><img src="media/strike.jpg" alt="蓝方基地顶部装甲被击中"><i class="play"></i><small>00:04</small></span>
+        <strong>远程打击</strong>
+        <span>追踪 42 mm 弹丸，直至命中基地顶部装甲。</span>
+      </button>
+    </div>
+  </section>
+  <section id="download">
+    <div class="wrap">
+      <div>
+        <h2>下载模拟器</h2>
+        <p>v0.1.162　·　客户端与裁判已随包提供</p>
+        <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases#下载与运行">安装与联机指南 ↗</a>
+      </div>
+      <div class="packages">
+        <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.162/RMUC2027-Windows-x64.zip"><b>Windows 11</b><small>x64　 /　 ZIP　 /　 328 MiB</small><span>↓</span></a>
+        <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.162/RMUC2027-Linux-x64.tar.gz"><b>Ubuntu 24.04</b><small>x86-64　 /　 TAR.GZ　 /　 366 MiB</small><span>↓</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>PnX　 /　 非官方模拟器</span><a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases">版本记录 ↗</a><a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.162/SHA256SUMS.txt">SHA-256 ↗</a></div></footer>
+<dialog aria-labelledby="film-title">
+  <div class="bar"><strong id="film-title"></strong><button aria-label="关闭播放器">×</button></div>
+  <video controls playsinline preload="none"></video>
+</dialog>
+</body>
+</html>
