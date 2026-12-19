@@ -2,7 +2,7 @@
 
 单机练习机器人操控，与队友在局域网对战，赛后切换第一人称和导播视角复盘。
 
-[宣传主页](https://pnx-hkustgz.github.io/rmuc-simulation-releases/) · [观看 60 秒实机剪辑](https://pnx-hkustgz.github.io/rmuc-simulation-releases/media/trailer.mp4) · [全部版本](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases)
+[宣传主页](https://pnx-hkustgz.github.io/rmuc-simulation-releases/) · [观看 60 秒实机剪辑](https://pnx-hkustgz.github.io/rmuc-simulation-releases/media/trailer.mp4?v=218) · [全部版本](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases)
 
 ## 下载与运行
 
@@ -29,4 +29,4 @@ cd RMUC2027-Linux-x64
 - **局域网比赛**　房主创建房间并允许局域网访问所选 UDP 端口（默认 17862）。队友选择「加入房间」，输入房主的局域网 IP、端口和房间码，选择不同席位后开赛。
 - **录像回放**　默认自动录制。在大厅打开回放，拖动时间轴或切换视角。可在设置中调整自动录制、画质、帧率和鼠标灵敏度。
 
-本项目由 PnX 团队独立开发，属于非官方模拟器。宣传片与演示取自第 152 场模拟比赛。
+本项目由 PnX 团队独立开发，属于非官方模拟器。宣传片与 23 个双视角比赛瞬间均取自第 218 场普通局（87/87 项验收通过）。

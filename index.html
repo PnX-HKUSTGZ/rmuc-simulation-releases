@@ -6,15 +6,15 @@
   <meta name="description" content="PnX 团队开发的 RMUC 2027 机甲对抗模拟器。观看双视角实机宣传片，下载 Windows 或 Linux 版，开始单机训练与局域网比赛。">
   <meta property="og:image" content="https://pnx-hkustgz.github.io/rmuc-simulation-releases/media/red3-studio.webp">
   <title>RMUC 2027 机甲对抗模拟器 | PnX</title>
-  <link rel="stylesheet" href="style.css?v=6">
-  <script defer src="site.js?v=5"></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script defer src="site.js?v=6"></script>
 </head>
 <body>
 <header>
   <nav class="wrap" aria-label="主导航">
     <a class="brand" href="#home"><i></i>PnX</a>
     <a href="#about">模拟器介绍</a>
-    <a href="#film">实机演示</a>
+    <a href="#film">比赛瞬间</a>
     <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases#下载与运行" class="guide">安装指南</a>
     <a class="nav-download" href="#download">下载模拟器</a>
   </nav>
@@ -29,9 +29,9 @@
     <h2><span>模拟器介绍</span></h2>
     <div class="wrap overview">
       <div class="preview">
-        <button data-film="trailer" data-title="RMUC 2027 实机宣传片" aria-label="观看一分钟实机宣传片">
-          <img src="media/duel.jpg" alt="红蓝步兵在高地交锋">
-          <i class="play"></i><span>实机宣传片　01:00</span>
+        <button data-film="trailer" data-mobile="trailer-mobile" data-title="RMUC 2027 实机宣传片" aria-label="观看一分钟实机宣传片">
+          <img src="media/218-trailer.jpg" alt="第218场实机对战的同步双视角画面">
+          <i class="play"></i><span>第218场 · 实机宣传片　01:00</span>
         </button>
       </div>
       <div class="copy">
@@ -42,22 +42,131 @@
     </div>
   </section>
   <section id="film">
-    <h2><span>实机演示</span></h2>
+    <h2><span>比赛瞬间</span></h2>
+    <div class="wrap film-controls"><p>第218场普通局 · 第三人称主画面 / 左下角同步第一人称</p>
+      <div class="film-filters" role="group" aria-label="比赛瞬间筛选">
+        <button type="button" data-category-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-category-filter="motion" aria-pressed="false">机动与越障</button>
+        <button type="button" data-category-filter="mechanism" aria-pressed="false">机构与补给</button>
+        <button type="button" data-category-filter="combat" aria-pressed="false">战斗与能量机关</button>
+        <button type="button" data-category-filter="command" aria-pressed="false">指挥与无人机</button>
+      </div><span class="film-count" aria-live="polite">23 个瞬间</span>
+    </div>
     <div class="wrap gallery">
-      <button data-film="stairs" data-title="轮腿登阶">
-        <span class="still"><img src="media/stairs.jpg" alt="蓝方步兵登上三级台阶"><i class="play"></i><small>00:12</small></span>
+      <button data-film="218-pickup" data-category="mechanism" data-title="重装取矿">
+        <span class="still"><img src="media/218-pickup.jpg" loading="lazy" alt="重装取矿，第三人称与第一人称同步画面"><i class="play"></i><small>00:15</small></span>
+        <strong>重装取矿</strong>
+        <span class="moment-description">机械臂伸出夹持科技核心并收入矿舱。</span>
+      </button>
+      <button data-film="218-duel" data-category="combat" data-title="步兵交锋">
+        <span class="still"><img src="media/218-duel.jpg" loading="lazy" alt="步兵交锋，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>步兵交锋</strong>
+        <span class="moment-description">轮腿步兵近距离对抗，观察瞄准、弹道和装甲受击。</span>
+      </button>
+      <button data-film="218-rough" data-category="motion" data-title="起伏路段">
+        <span class="still"><img src="media/218-rough.jpg" loading="lazy" alt="起伏路段，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>起伏路段</strong>
+        <span class="moment-description">重装机器人采用正常底盘跟随穿越起伏路段。</span>
+      </button>
+      <button data-film="218-drone" data-category="command" data-title="无人机突击">
+        <span class="still"><img src="media/218-drone.jpg" loading="lazy" alt="无人机突击，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>无人机突击</strong>
+        <span class="moment-description">无人机出动并撞击蓝方前哨，裁判确认伤害。</span>
+      </button>
+      <button data-film="218-level1" data-category="mechanism" data-title="一级兑换">
+        <span class="still"><img src="media/218-level1.jpg" loading="lazy" alt="一级兑换，第三人称与第一人称同步画面"><i class="play"></i><small>00:20</small></span>
+        <strong>一级兑换</strong>
+        <span class="moment-description">观察从开始对位、机械臂调整到一级兑换成功。</span>
+      </button>
+      <button data-film="218-level2" data-category="mechanism" data-title="二级兑换">
+        <span class="still"><img src="media/218-level2.jpg" loading="lazy" alt="二级兑换，第三人称与第一人称同步画面"><i class="play"></i><small>00:18</small></span>
+        <strong>二级兑换</strong>
+        <span class="moment-description">调整矿物位姿，完成第二级兑换和机构回收。</span>
+      </button>
+      <button data-film="218-sentry" data-category="command" data-title="半自动哨兵">
+        <span class="still"><img src="media/218-sentry.jpg" loading="lazy" alt="半自动哨兵，第三人称与第一人称同步画面"><i class="play"></i><small>00:18</small></span>
+        <strong>半自动哨兵</strong>
+        <span class="moment-description">哨兵执行导航目标，移动并搜索目标。</span>
+      </button>
+      <button data-film="218-small-rune" data-category="combat" data-title="小能量机关">
+        <span class="still"><img src="media/218-small-rune.jpg" loading="lazy" alt="小能量机关，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>小能量机关</strong>
+        <span class="moment-description">红方哨兵按亮靶顺序完成小能量机关打击。</span>
+      </button>
+      <button data-film="218-outpost" data-category="combat" data-title="前哨攻防">
+        <span class="still"><img src="media/218-outpost.jpg" loading="lazy" alt="前哨攻防，第三人称与第一人称同步画面"><i class="play"></i><small>00:09</small></span>
+        <strong>前哨攻防</strong>
+        <span class="moment-description">前哨站受击、摧毁与重新归属的赛场反馈。</span>
+      </button>
+      <button data-film="218-remote-heal" data-category="mechanism" data-title="远程回血">
+        <span class="still"><img src="media/218-remote-heal.jpg" loading="lazy" alt="远程回血，第三人称与第一人称同步画面"><i class="play"></i><small>00:06</small></span>
+        <strong>远程回血</strong>
+        <span class="moment-description">实际血量缺口下发起远程补血，观察生命值变化。</span>
+      </button>
+      <button data-film="218-stairs-up" data-category="motion" data-title="轮腿登阶">
+        <span class="still"><img src="media/218-stairs-up.jpg" loading="lazy" alt="轮腿登阶，第三人称与第一人称同步画面"><i class="play"></i><small>00:13</small></span>
         <strong>轮腿登阶</strong>
-        <span>跟随蓝方 3 号，逐级跃上高台。</span>
+        <span class="moment-description">连续越过四级台阶，登上高台并停车。</span>
       </button>
-      <button data-film="exchange" data-title="三级兑矿">
-        <span class="still"><img src="media/exchange.jpg" alt="机械臂夹持能量单元对准兑换头"><i class="play"></i><small>00:16</small></span>
-        <strong>三级兑矿</strong>
-        <span>提拉、翻转、对正，近看机械臂完成装配。</span>
+      <button data-film="218-stairs-down" data-category="motion" data-title="轮腿直行下台">
+        <span class="still"><img src="media/218-stairs-down.jpg" loading="lazy" alt="轮腿直行下台，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>轮腿直行下台</strong>
+        <span class="moment-description">降低腿长、底盘跟随，下台后恢复标准腿长。</span>
       </button>
-      <button data-film="strike" data-title="远程打击">
-        <span class="still"><img src="media/strike.jpg" alt="蓝方基地顶部装甲被击中"><i class="play"></i><small>00:04</small></span>
-        <strong>远程打击</strong>
-        <span>追踪 42 mm 弹丸，直至命中基地顶部装甲。</span>
+      <button data-film="218-big-rune" data-category="combat" data-title="大能量机关">
+        <span class="still"><img src="media/218-big-rune.jpg" loading="lazy" alt="大能量机关，第三人称与第一人称同步画面"><i class="play"></i><small>00:09</small></span>
+        <strong>大能量机关</strong>
+        <span class="moment-description">蓝方哨兵完成大能量机关全部亮靶打击。</span>
+      </button>
+      <button data-film="218-fortress" data-category="combat" data-title="堡垒开甲与击毁">
+        <span class="still"><img src="media/218-fortress.jpg" loading="lazy" alt="堡垒开甲与击毁，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>堡垒开甲与击毁</strong>
+        <span class="moment-description">红方堡垒开甲，随后红4击毁蓝方步兵。</span>
+      </button>
+      <button data-film="218-aa" data-category="motion" data-title="A–A 台阶转场">
+        <span class="still"><img src="media/218-aa.jpg" loading="lazy" alt="A–A 台阶转场，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>A–A 台阶转场</strong>
+        <span class="moment-description">低腿长配合攀阶，通过中央高地侧面的台阶。</span>
+      </button>
+      <button data-film="218-module" data-category="mechanism" data-title="重装模块安装">
+        <span class="still"><img src="media/218-module.jpg" loading="lazy" alt="重装模块安装，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>重装模块安装</strong>
+        <span class="moment-description">重装机器人取得并安装发射模块。</span>
+      </button>
+      <button data-film="218-dart-fixed" data-category="command" data-title="固定目标飞镖">
+        <span class="still"><img src="media/218-dart-fixed.jpg" loading="lazy" alt="固定目标飞镖，第三人称与第一人称同步画面"><i class="play"></i><small>00:07</small></span>
+        <strong>固定目标飞镖</strong>
+        <span class="moment-description">蓝方连续两发飞镖命中固定基地目标。</span>
+      </button>
+      <button data-film="218-respawn" data-category="mechanism" data-title="阵亡与免费复活">
+        <span class="still"><img src="media/218-respawn.jpg" loading="lazy" alt="阵亡与免费复活，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>阵亡与免费复活</strong>
+        <span class="moment-description">复活读条结束，机器人进入虚弱状态。</span>
+      </button>
+      <button data-film="218-resupply" data-category="motion" data-title="回家补给">
+        <span class="still"><img src="media/218-resupply.jpg" loading="lazy" alt="回家补给，第三人称与第一人称同步画面"><i class="play"></i><small>00:12</small></span>
+        <strong>回家补给</strong>
+        <span class="moment-description">普通复活后返回补给区，回血至满血。</span>
+      </button>
+      <button data-film="218-hero-shot" data-category="combat" data-title="42 mm 远程打击">
+        <span class="still"><img src="media/218-hero-shot.jpg" loading="lazy" alt="42 mm 远程打击，第三人称与第一人称同步画面"><i class="play"></i><small>00:08</small></span>
+        <strong>42 mm 远程打击</strong>
+        <span class="moment-description">重装机器人远程攻击蓝方基地顶部装甲。</span>
+      </button>
+      <button data-film="218-level3" data-category="mechanism" data-title="三级兑换">
+        <span class="still"><img src="media/218-level3.jpg" loading="lazy" alt="三级兑换，第三人称与第一人称同步画面"><i class="play"></i><small>00:25</small></span>
+        <strong>三级兑换</strong>
+        <span class="moment-description">完整记录多自由度对位、三级兑换成功与回收。</span>
+      </button>
+      <button data-film="218-base-attack" data-category="combat" data-title="基地压制">
+        <span class="still"><img src="media/218-base-attack.jpg" loading="lazy" alt="基地压制，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>基地压制</strong>
+        <span class="moment-description">步兵持续攻击已开甲的基地，显示伤害反馈。</span>
+      </button>
+      <button data-film="218-dart-moving" data-category="command" data-title="随机移动目标飞镖">
+        <span class="still"><img src="media/218-dart-moving.jpg" loading="lazy" alt="随机移动目标飞镖，第三人称与第一人称同步画面"><i class="play"></i><small>00:10</small></span>
+        <strong>随机移动目标飞镖</strong>
+        <span class="moment-description">蓝方两发飞镖命中随机移动目标，进入终局。</span>
       </button>
     </div>
   </section>
