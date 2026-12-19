@@ -13,6 +13,7 @@
 <header>
   <nav class="wrap" aria-label="主导航">
     <a class="brand" href="#home"><i></i>PnX</a>
+    <a href="#about">模拟器介绍</a>
     <a href="#film">实机演示</a>
     <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases#下载与运行" class="guide">安装指南</a>
     <a class="nav-download" href="#download">下载模拟器</a>
@@ -20,22 +21,30 @@
 </header>
 <main id="home">
   <section class="hero">
-    <video id="backdrop" muted playsinline loop poster="media/hero.jpg" aria-hidden="true"></video>
     <div class="wrap">
-      <div class="intro">
-        <h1><em>RMUC <span>2027</span></em>机甲对抗模拟器</h1>
-        <p>单机训练　/　局域网对战　/　双视角回放</p>
-        <div class="actions">
-          <a class="cta" href="#download">立即下载 <span>↓</span></a>
-          <button data-film="trailer" data-title="RMUC 2027 实机宣传片"><i class="play"></i>观看宣传片 <small>01:00</small></button>
-        </div>
-      </div>
-      <button id="motion" aria-label="暂停背景视频" hidden>Ⅱ</button>
+      <h1>RMUC 2027 机甲对抗模拟器</h1>
     </div>
   </section>
-  <section id="film" class="wrap">
-    <h2>赛场瞬间</h2>
-    <div class="gallery">
+  <section id="about">
+    <h2><span>模拟器介绍</span></h2>
+    <div class="wrap overview">
+      <div class="preview">
+        <button data-film="trailer" data-title="RMUC 2027 实机宣传片" aria-label="观看一分钟实机宣传片">
+          <video id="backdrop" muted playsinline loop poster="media/hero.jpg" aria-hidden="true"></video>
+          <i class="play"></i><span>实机宣传片　01:00</span>
+        </button>
+        <button id="motion" aria-label="暂停背景视频" hidden>Ⅱ</button>
+      </div>
+      <div class="copy">
+        <p>RMUC 2027 是由 PnX 团队开发的机甲对抗模拟器。你可以在<strong>单机训练</strong>中选择机器人，练习轮腿登阶、机械臂兑矿和远程射击，也可以和队友在<strong>局域网</strong>内创建房间，分坐红蓝两方，打一场完整的七分钟比赛。</p>
+        <p>赛后打开录像，切换<strong>第一人称与导播视角</strong>，对照准星和装甲上的弹着点。</p>
+        <a class="cta" href="#download">下载模拟器　↓</a>
+      </div>
+    </div>
+  </section>
+  <section id="film">
+    <h2><span>实机演示</span></h2>
+    <div class="wrap gallery">
       <button data-film="stairs" data-title="轮腿登阶">
         <span class="still"><img src="media/stairs.jpg" alt="蓝方步兵登上三级台阶"><i class="play"></i><small>00:12</small></span>
         <strong>轮腿登阶</strong>
@@ -54,9 +63,9 @@
     </div>
   </section>
   <section id="download">
+    <h2><span>下载模拟器</span></h2>
     <div class="wrap">
       <div>
-        <h2>下载模拟器</h2>
         <p>v0.1.162　·　客户端与裁判已随包提供</p>
         <a href="https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases#下载与运行">安装与联机指南 ↗</a>
       </div>
