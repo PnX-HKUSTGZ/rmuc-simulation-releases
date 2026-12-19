@@ -14,30 +14,34 @@ nav { height: 68px; gap: 38px; font-size: 15px; font-weight: 600 }
 nav a:not(.nav-download):hover,footer a:hover,#download a:hover { color: var(--accent) }
 .nav-download:hover { background: #493719 }
 
-.hero { background:linear-gradient(90deg,#071322ed,#0c244378 60%,#071529aa),url(media/arena.jpg) center/cover }
-.hero .wrap { height:clamp(220px,17.5vw,340px); display:flex; align-items:center }
-h1 { font-size:clamp(28px,2.75vw,48px); font-weight:500; text-shadow:0 2px 12px #000; letter-spacing:.025em }
-h2 { position:relative; display:grid; place-items:center; margin:0; height:54px; background:linear-gradient(#444956,#444956) center/100% 1px no-repeat; transform:translateY(-50%); font-size:25px; font-weight:500; letter-spacing:.08em }
-h2 span,h2::before { width:min(440px,72vw); height:48px; display:grid; place-items:center; clip-path:polygon(0 0,100% 0,90% 86%,52% 86%,50% 100%,48% 86%,10% 86%); padding-bottom:7px; background:linear-gradient(#313641,#242935) }
-h2::before { content:""; position:absolute; z-index:-1; background:#566070; transform:translateY(2px) scaleX(1.025) }
-.overview,.gallery,#download .wrap { width:min(78%,1160px); margin:30px auto 116px }
-.overview { display:grid; grid-template-columns:41% 1fr; gap:34px; align-items:center }
+.hero { background:#020b19; position:relative; overflow:hidden }
+.hero::before { content:""; position:absolute; inset:0 0 0 auto; aspect-ratio:3; background:url(media/competition.webp) center/cover; mask-image:linear-gradient(90deg,transparent,black 22%) }
+.hero .wrap { position:relative }
+.hero .wrap { height:clamp(300px,27vw,510px); display:flex; align-items:center }
+h1 { font-size:clamp(26px,2.4vw,44px); font-weight:500; letter-spacing:.12em; line-height:1.2 }
+h1 em { display:block; margin:0 0 14px -3px; font:italic 900 clamp(52px,5vw,94px)/1 Arial,sans-serif; letter-spacing:-.045em }
+h2 { position:relative; display:grid; place-items:center; margin:0; height:54px; background:linear-gradient(#444956,#444956) center/100% 1px no-repeat; transform:translateY(-50%); font-size:23px; font-weight:500; letter-spacing:.08em }
+h2 span,h2::before { width:min(392px,68vw); height:48px; display:grid; place-items:center; clip-path:polygon(0 0,100% 0,90% 86%,52% 86%,50% 100%,48% 86%,10% 86%); padding-bottom:7px; background:linear-gradient(#313641,#242935) }
+h2::before { content:""; position:absolute; z-index:-1; background:#424955; transform:translateY(2px) scaleX(1.025) }
+.overview,.gallery,#download .wrap { width:min(78%,1160px); margin:14px auto 84px }
+.overview { display:grid; grid-template-columns:44% 1fr; gap:34px; align-items:center }
 .copy { line-height:1.95; color:#bcc2cc }
 .copy p { margin:0 0 14px }
 .copy strong,.nav-download { color:var(--accent); font-weight:500 }
 .cta { display:inline-block; color:#10131a; background:var(--accent); font-weight:bold; padding:5px 22px; clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px) }
 .cta:hover { background:#ffdc82 }
 .preview,.preview button:first-child { position:relative; display:block; width:100% }
-.preview video { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:68% center; filter:brightness(.76) }
+.preview img { filter:brightness(.79) }
+.preview button::after,.still::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 62%,#03060cbf); pointer-events:none }
+.preview span,.still small,.still .play { z-index:1 }
 .preview .play { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:68px; box-shadow:0 0 0 6px #ffffff22; background:#05091166 }
 .preview .play::before { transform:scale(1.6) }
 .preview span { position:absolute; left:18px; bottom:14px; text-shadow:0 2px 5px #000; font-size:14px }
-#motion { position:absolute; right:14px; bottom:12px; width:32px; height:32px; background:#0007 }
 .play { border-radius:50%; width:34px; height:34px; border:1.5px solid; display:grid; place-items:center }
 .play::before { content:''; margin-left:3px; border:6px solid transparent; border-right:0; border-left:9px solid currentColor }
 button:hover .play { background:var(--accent); border-color:var(--accent) }
 small { font-weight:400; font-size:13px; font-variant-numeric:tabular-nums }
-.gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:46px }
+.gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:14px }
 .gallery button { text-align:left; align-self:start }
 .still { position:relative; color:white; display:block; overflow:hidden; background:#111521 }
 img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; transition:transform .5s }
@@ -64,7 +68,7 @@ dialog video { display:block; width:100%; aspect-ratio:16/9; max-height:80dvh; b
 body:has(dialog[open]) { overflow:hidden }
 
 @media(max-width:1000px) {
-  .overview,.gallery,#download .wrap { width:88%; margin:28px auto 92px }
+  .overview,.gallery,#download .wrap { width:88%; margin:12px auto 72px }
   .overview { grid-template-columns:40% 1fr; gap:22px }
   .copy { font-size:15px }
   #download .wrap { grid-template-columns:1fr }
@@ -74,11 +78,13 @@ body:has(dialog[open]) { overflow:hidden }
   .brand { font-size:24px }
   .brand i { width:17px; height:16px }
   .guide,nav a[href="#about"] { display:none }
-  .nav-download { padding:0 }
-  .hero .wrap { height:196px }
-  h1 { font-size:clamp(22px,6vw,32px) }
+  .nav-download { padding:5px 10px }
+  .hero::before { right:calc(24% - 157px); background-image:linear-gradient(90deg,#010a19ee 25%,transparent 75%),url(media/competition.webp) }
+  .hero .wrap { height:212px }
+  h1 { font-size:clamp(16px,4vw,25px); letter-spacing:.05em }
+  h1 em { font-size:8vw; margin:0 0 8px }
   h2 { font-size:20px }
-  .overview,.gallery { grid-template-columns:1fr; gap:25px }
+  .overview,.gallery { grid-template-columns:1fr; gap:22px }
   .gallery strong { font-size:20px; margin-top:8px }
   .packages a { grid-template-columns:1fr 30px; gap:4px; font-size:19px }
   .packages span { grid-area:1/2/3/3 }
