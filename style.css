@@ -14,17 +14,13 @@ nav { height: 68px; gap: 38px; font-size: 15px; font-weight: 600 }
 nav a:not(.nav-download):hover,footer a:hover,#download a:hover { color: var(--accent) }
 .nav-download:hover { background: #493719 }
 
-.hero { position:relative; overflow:hidden; background:#050c17 }
+.hero { position:relative; overflow:hidden; background:#020712 }
 .hero::before {
-  content:""; position:absolute; inset:-24px;
-  background:linear-gradient(95deg,#020914fa 8%,#041027cc 44%,#0a234a66 79%,#030d20d9),url(media/arena.jpg) center/cover;
-  filter:blur(8px)
+  content:""; position:absolute; inset:0 0 0 auto; aspect-ratio:3;
+  background:url(media/red3-studio.webp) center/contain no-repeat;
+  mask-image:linear-gradient(90deg,transparent,black 18%)
 }
-.hero .wrap { position:relative; height:clamp(300px,26vw,490px); display:flex; align-items:center }
-.infantry {
-  position:absolute; right:0; width:47%; height:100%; object-fit:contain;
-  filter:drop-shadow(0 15px 10px #0009)
-}
+.hero .wrap { position:relative; height:min(30vw,510px); display:flex; align-items:center }
 h1 { font-size:clamp(26px,2.4vw,44px); font-weight:500; letter-spacing:.12em; line-height:1.2 }
 h1 em { display:block; margin:0 0 14px -3px; font:italic 900 clamp(52px,5vw,94px)/1 Arial,sans-serif; letter-spacing:-.045em }
 h2 { position:relative; display:grid; place-items:center; margin:0; height:54px; background:linear-gradient(#444956,#444956) center/100% 1px no-repeat; transform:translateY(-50%); font-size:23px; font-weight:500; letter-spacing:.08em }
@@ -86,10 +82,10 @@ body:has(dialog[open]) { overflow:hidden }
   .brand i { width:17px; height:16px }
   .guide,nav a[href="#about"] { display:none }
   .nav-download { padding:5px 10px }
-  .hero .wrap { height:clamp(194px,47vw,264px) }
-  .infantry { width:56%; right:-6%; top:-4% }
+  .hero .wrap { height:49vw; padding-bottom:7vw }
+  .hero::before { right:-10%; bottom:7vw; mask-image:linear-gradient(90deg,transparent 20%,black 50%) }
   h1 { font-size:clamp(16px,4vw,25px); letter-spacing:.05em }
-  h1 em { font-size:8vw; margin:0 0 8px }
+  h1 em { font-size:7.4vw; margin:0 0 8px }
   h2 { font-size:20px }
   .overview,.gallery { grid-template-columns:1fr; gap:22px }
   .gallery strong { font-size:20px; margin-top:8px }
