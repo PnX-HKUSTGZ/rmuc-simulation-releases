@@ -23,7 +23,10 @@ for (const button of document.querySelectorAll('[data-film]')) {
     resumeBackground = !background.paused
     background.pause()
     document.querySelector('#film-title').textContent = button.dataset.title
-    player.src = 'media/' + button.dataset.film + '.mp4'
+    const compact = matchMedia('(max-width: 720px)').matches || navigator.connection?.saveData
+    const film = button.dataset.film
+    const source = film === 'trailer' && compact ? 'trailer-mobile' : film
+    player.src = 'media/' + source + '.mp4'
     dialog.showModal()
     player.play().catch(() => player.focus())
   }
