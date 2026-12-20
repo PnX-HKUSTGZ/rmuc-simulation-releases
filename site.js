@@ -7,7 +7,7 @@ for (const button of document.querySelectorAll('[data-film]')) {
     const compact = matchMedia('(max-width: 720px)').matches || navigator.connection?.saveData
     const film = button.dataset.film
     const source = compact && button.dataset.mobile ? button.dataset.mobile : film
-    player.src = 'media/' + source + '.mp4?v=218'
+    player.src = 'media/' + source + '.mp4?v=' + (film.startsWith('223-') ? '223' : '218')
     dialog.showModal()
     player.play().catch(() => player.focus())
   }
