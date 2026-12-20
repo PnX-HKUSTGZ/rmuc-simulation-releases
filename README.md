@@ -6,12 +6,12 @@
 
 ## 下载与运行
 
-| 平台 | v0.1.223 完整包 | 图形环境 |
+| 平台 | v0.1.228 完整包 | 图形环境 |
 | --- | --- | --- |
-| Windows 11 x64 | [下载 ZIP · 310 MiB](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.223/RMUC2027-Windows-x64.zip) | Direct3D 11 |
-| Ubuntu 24.04 x86-64 | [下载 tar.gz · 347 MiB](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.223/RMUC2027-Linux-x64.tar.gz) | OpenGL 驱动 |
+| Windows 11 x64 | [下载 ZIP · 310 MiB](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.228/RMUC2027-Windows-x64.zip) | Direct3D 11 |
+| Ubuntu 24.04 x86-64 | [下载 tar.gz · 347 MiB](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.228/RMUC2027-Linux-x64.tar.gz) | OpenGL 驱动 |
 
-包内已包含客户端、裁判、运行库和赛场资源。请完整解压，保留 `runtime` 目录和 `.pck` 文件。[SHA-256 校验值](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.223/SHA256SUMS.txt)
+包内已包含客户端、裁判、运行库和赛场资源。请完整解压，保留 `runtime` 目录和 `.pck` 文件。[SHA-256 校验值](https://github.com/PnX-HKUSTGZ/rmuc-simulation-releases/releases/download/v0.1.228/SHA256SUMS.txt)
 
 **Windows** 右键压缩包，选择「全部解压」，打开 `RMUC2027-Windows-x64`，双击 `RMUC2027.exe`。
 
